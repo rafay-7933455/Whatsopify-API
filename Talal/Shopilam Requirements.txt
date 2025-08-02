@@ -1,0 +1,48 @@
+1. Chrome extension framework
+2. Build a chrome extension
+3. Use API of shopify via shopilam
+4. Build a chatbot
+6. Build an AI model (I. To response to the inquiries relating delivery status, II. Price inquiry)
+7. Frontend
+8. UI/UX design
+
+
+
+
+
+
+
+
+Price inquiry:
+Customer can ask about price in different way (screenshot, name etc)
+
+
+Which framework are we going to use? (Django/Flask/FAST)
+Can we use OpenAI API instead of training a new model? If not, which LLM are we goin to use?
+Are we making the APP for the reseller?
+
+APIs:
+1. Authorization for Shopilam APIs (Test Login)
+2. Get all orders of the client. (Already available)
+3. Get all the orders of the reseller. (Already available)
+4. Get price of a single product. (Not available)
+5. Get delivery status of a particular order. (Not available)
+6. Get the complete catalogue of the reseller. (Not available)
+
+
+API endpoints to be made:
+GET: items from the catalogue
+	Body: reseller name/ id (token/key)
+	Headers: N/A
+GET: price of an item
+	Body: reseller name/id (token/key)
+	Headers: N/A
+GET: details of a 1 particular order
+	Body: reseller name/id (token/key), order id
+	Header: N/A
+GET: details of all orders of a single customer
+	Body: reseller name/id (token/key), customer id
+	Header: N/A
+GET: details of all the orders of a reseller
+	Body: reseller name/id (token/key)
+	Header: auth token of reseller

@@ -1,0 +1,4 @@
+notes
+products
+logs
+q: how to add automatic authentication key?
